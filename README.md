@@ -1,2 +1,2 @@
-# CoCo-Reslusi
+# CoCo-Resolusi
 Menyimpan Resolusi Untuk Kepedapnnya
